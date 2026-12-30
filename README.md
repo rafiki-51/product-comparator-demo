@@ -1,42 +1,96 @@
-# 🛍️ Product Comparator – Responsive Web Demo
+# Product Comparator
 
-This is a functional front-end prototype for a product comparison platform. It allows users to search for a product and view different store options with prices, badges, and links to external websites.
+**Responsive Product Comparison Web Application**
 
-## 🔍 Features
+Independent Frontend Development Project | Costa Rica
 
-- Search bar to filter products by name
-- Display of products with:
-  - Price and store name
-  - Visual badges (e.g., Free Shipping, Featured Store, Gold Medal)
-- Responsive design using Bootstrap
-- Demo version with static data (JavaScript array)
+## Project Overview
 
-## 🧰 Technologies Used
+Product Comparator is a responsive frontend prototype designed
+to help users compare products, prices, and offers from different
+stores through a centralized web interface.
 
-- HTML5
-- CSS3 (Bootstrap 5)
-- JavaScript (Vanilla)
-- Netlify (for hosting)
+The project demonstrates practical frontend development,
+responsive design, client-side data filtering, and
+product-oriented user interface development.
 
-## 🚀 Live Demo
+## Key Features
 
-👉 [View the live demo on Netlify](https://mi-comparador-demo.netlify.app/)
+- Product search and filtering by name.
+- Product price and store information.
+- Product and store promotional badges.
+- External store links.
+- Responsive interface for desktop and mobile devices.
+- Client-side product data management using JavaScript arrays.
 
+## Technology Stack
 
-## 🔧 Future Improvements
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML5, CSS3 |
+| UI Framework | Bootstrap 5 |
+| Programming | Vanilla JavaScript |
+| Data Source | Static JavaScript Arrays |
+| Hosting | Netlify |
+| Version Control | Git, GitHub |
 
-- Admin panel to manually register stores and products
-- Backend with PHP and MySQL
-- Analytics to track searches and clicks
-- Store rating system
+## Application Screenshots
 
-## 👨‍💻 About the Developer
+### Main Interface
 
-**Rafael Estrada**  
-Full-Stack Developer  
-🌐 [Portfolio / Freelancer profile](#) *(https://www.freelancer.es/u/rafestca731)*
+![Main product comparison interface](main.png)
 
----
+### Responsive Design
 
-> This project is part of my professional portfolio to demonstrate modern front-end development and project structuring.  
-> Feedback is welcome!
+![Responsive application layout](responsive.png)
+
+### Product Search
+
+![Product search and filtering](searching.png)
+
+## Live Demo
+
+[Product Comparator on Netlify](https://mi-comparador-demo.netlify.app/)
+
+## Engineering Highlights
+
+### Client-Side Data Filtering
+
+JavaScript provides product search and filtering without
+requiring a backend service.
+
+### Responsive User Interface
+
+Bootstrap supports layouts designed for different screen
+sizes and devices.
+
+### Product Presentation
+
+The interface organizes product information, pricing, store
+details, and promotional indicators to support product comparison.
+
+## Future Development
+
+Potential enhancements include:
+
+- Administrative product and store management.
+- Backend integration using PHP and MySQL.
+- Search and click analytics.
+- Store rating functionality.
+- Dynamic product data management.
+
+## Project Status
+
+**Frontend prototype.**
+
+The current implementation uses static product data.
+Backend services, database integration, and administrative
+workflows remain proposed enhancements.
+
+## Author
+
+**Rafael Estrada**
+
+Software Engineer | IAM, Cloud Security, Web Development & Automation
+
+[GitHub Profile](https://github.com/rafiki-51) | [Freelancer Profile](https://www.freelancer.com/u/rafestca731)
